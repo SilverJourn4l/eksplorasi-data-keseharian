@@ -22,6 +22,10 @@ Jurnal ini membedah fenomena keseharian lewat data publik Indonesia. Arsip tiap 
 | 011 | Keuangan | Harga setelah Lebaran: turun atau lengket? |
 | 012 | Keuangan | Biaya masuk sekolah |
 | 013 | Kota | Panas puncak kemarau, dibandingkan dengan Edisi 001 |
+| 014 | Lingkungan | Banjir bandang Sumatra akhir 2025: seberapa ekstrem hujannya? |
+| 015 | Lingkungan | Karhutla 2026: seburuk 2015? |
+| 016 | Keuangan | Rupiah awal 2027: di kisaran berapa, dan seberapa bisa dipercaya perkiraannya? |
+| 017 | Ekonomi | Anak muda menganggur: seberapa besar, dan apakah ini masalah baru? |
 
 ## Kejujuran sumber
 
