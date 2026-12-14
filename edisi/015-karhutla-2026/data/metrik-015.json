@@ -1,0 +1,97 @@
+{
+ "edisi": 15,
+ "jendela_titik_panas": {
+  "tanggal": [
+   "10-02",
+   "10-09"
+  ],
+  "per_tahun": {
+   "2015": 4370,
+   "2016": 92,
+   "2017": 116,
+   "2018": 820,
+   "2019": 697,
+   "2020": 163,
+   "2021": 81,
+   "2022": 14,
+   "2023": 1235,
+   "2024": 129,
+   "2026": 4621
+  },
+  "median_2015_2024": 146.0,
+  "rasio_ke_median": 31.65068493150685,
+  "rasio_ke_2015": 1.057437070938215,
+  "provinsi": {
+   "Central Kalimantan": 1447,
+   "South Sumatra": 1047,
+   "Papua": 845,
+   "West Kalimantan": 268,
+   "West Papua": 179,
+   "East Kalimantan": 178,
+   "South Kalimantan": 157,
+   "Jambi": 74,
+   "Maluku": 60,
+   "Bangka-Belitung Islands": 58,
+   "North Maluku": 56,
+   "Lampung": 53,
+   "South Sulawesi": 53,
+   "Central Sulawesi": 44,
+   "Southeast Sulawesi": 34,
+   "East Java": 23,
+   "East Nusa Tenggara": 20,
+   "Gorontalo": 11,
+   "North Sulawesi": 5,
+   "West Sulawesi": 5,
+   "West Nusa Tenggara": 2,
+   "West Java": 1,
+   "Riau": 1
+  }
+ },
+ "oni_vs_luas": {
+  "n": 11,
+  "spearman": 0.790909090909091,
+  "p_permutasi": 0.0057994200579942,
+  "rasio_per_derajat": 2.5695043396231982,
+  "ci95": [
+   1.8850272157452408,
+   4.66125881721459
+  ],
+  "oni_jas_2026": 2.16,
+  "rentang_oni_2015_2025": [
+   -0.78,
+   1.73
+  ]
+ },
+ "hujan_jas_anomali_pct": {
+  "2015": -61.1,
+  "2016": 56.6,
+  "2017": 47.4,
+  "2018": -8.0,
+  "2019": -38.0,
+  "2020": 59.5,
+  "2021": 106.1,
+  "2022": 132.8,
+  "2023": 5.5,
+  "2024": 49.1,
+  "2025": 114.0,
+  "2026": -47.2
+ },
+ "hujan_jas_2026_per_titik_pct": {
+  "Jambi (Muaro Jambi)": -60.7,
+  "Kalbar (Kubu Raya)": -66.9,
+  "Kalteng (Pulang Pisau)": -73.8,
+  "Papua Selatan (Merauke)": -12.9,
+  "Riau (Bengkalis)": -4.9,
+  "Sumsel (OKI)": -64.1,
+  "rerata": -47.2
+ },
+ "hujan_jas_2015_per_titik_pct": {
+  "Jambi (Muaro Jambi)": -60.0,
+  "Kalbar (Kubu Raya)": -35.2,
+  "Kalteng (Pulang Pisau)": -76.9,
+  "Papua Selatan (Merauke)": -79.9,
+  "Riau (Bengkalis)": -28.4,
+  "Sumsel (OKI)": -86.0,
+  "rerata": -61.1
+ }
+}

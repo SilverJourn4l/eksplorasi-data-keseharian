@@ -1,0 +1,309 @@
+{
+ "edisi": 16,
+ "panen": "2026-12-11",
+ "diunduh": "2026-12-14",
+ "sumber": [
+  "Kurs acuan ECB USD/IDR lewat Frankfurter (api.frankfurter.dev)",
+  "FRED: DFF (Federal Reserve), DTWEXBGS (Federal Reserve), DCOILBRENTEU (U.S. EIA)"
+ ],
+ "kini": {
+  "kurs_terakhir": 18391.0,
+  "tanggal_terakhir": "2026-12-11",
+  "kurs_awal_2026": 16716.0,
+  "kurs_1_okt_2026": 17946.0,
+  "perubahan_sejak_awal_2026_persen": 10.020339794209132,
+  "perubahan_sejak_1_okt_persen": 2.479661205839734,
+  "tertinggi_seri": 18412.0,
+  "tanggal_tertinggi": "2026-12-02",
+  "sd_perubahan_21hari_persen_sejak_2012": 2.238783152787521,
+  "sd_perubahan_63hari_persen_sejak_2012": 3.5750990665217466,
+  "persen_bulan_melemah_2012_2026": 62.22397476340694
+ },
+ "uji_model": [
+  {
+   "horizon_hari": 21,
+   "model": "Tren lima tahun (drift)",
+   "rmse_vs_rw": 1.0000726667328967,
+   "mae_vs_rw": 0.9980555975750574,
+   "dm_stat": -0.0072115493711412395,
+   "dm_p": 0.9942479584661892,
+   "arah_benar": 0.6136662286465178,
+   "n_asal": 761,
+   "n_efektif": 181.1904761904762
+  },
+  {
+   "horizon_hari": 21,
+   "model": "Momentum 3 bulan",
+   "rmse_vs_rw": 0.9907943019178003,
+   "mae_vs_rw": 0.9774294443328698,
+   "dm_stat": 1.1736418484575593,
+   "dm_p": 0.24090617542870407,
+   "arah_benar": 0.6241787122207622,
+   "n_asal": 761,
+   "n_efektif": 181.1904761904762
+  },
+  {
+   "horizon_hari": 21,
+   "model": "Penggerak global",
+   "rmse_vs_rw": 1.0485256128695084,
+   "mae_vs_rw": 1.02331859184406,
+   "dm_stat": -1.231890291236197,
+   "dm_p": 0.21837107403233125,
+   "arah_benar": 0.5440210249671484,
+   "n_asal": 761,
+   "n_efektif": 181.1904761904762
+  },
+  {
+   "horizon_hari": 21,
+   "model": "Gabungan",
+   "rmse_vs_rw": 1.0832764223819604,
+   "mae_vs_rw": 1.0716513627839315,
+   "dm_stat": -1.9507557223934628,
+   "dm_p": 0.051453281394200134,
+   "arah_benar": 0.5282522996057819,
+   "n_asal": 761,
+   "n_efektif": 181.1904761904762
+  },
+  {
+   "horizon_hari": 63,
+   "model": "Tren lima tahun (drift)",
+   "rmse_vs_rw": 0.9944665575051648,
+   "mae_vs_rw": 0.9884840036882974,
+   "dm_stat": 0.17058108254517787,
+   "dm_p": 0.8645990574308702,
+   "arah_benar": 0.6613545816733067,
+   "n_asal": 753,
+   "n_efektif": 59.76190476190476
+  },
+  {
+   "horizon_hari": 63,
+   "model": "Momentum 3 bulan",
+   "rmse_vs_rw": 0.9886115937669449,
+   "mae_vs_rw": 0.9633304283767268,
+   "dm_stat": 0.4242015359121836,
+   "dm_p": 0.6715401623672488,
+   "arah_benar": 0.6533864541832669,
+   "n_asal": 753,
+   "n_efektif": 59.76190476190476
+  },
+  {
+   "horizon_hari": 63,
+   "model": "Penggerak global",
+   "rmse_vs_rw": 1.0381196377982373,
+   "mae_vs_rw": 1.007399656525325,
+   "dm_stat": -0.7244370692951082,
+   "dm_p": 0.46902277169523887,
+   "arah_benar": 0.6135458167330677,
+   "n_asal": 753,
+   "n_efektif": 59.76190476190476
+  },
+  {
+   "horizon_hari": 63,
+   "model": "Gabungan",
+   "rmse_vs_rw": 1.0783419593383123,
+   "mae_vs_rw": 1.0415480498478686,
+   "dm_stat": -1.4369288919539656,
+   "dm_p": 0.15115411486437313,
+   "arah_benar": 0.602921646746348,
+   "n_asal": 753,
+   "n_efektif": 59.76190476190476
+  }
+ ],
+ "kalibrasi": [
+  {
+   "horizon_hari": 21,
+   "tingkat": 0.5,
+   "cakupan_ewma": 0.580814717477004,
+   "cakupan_empiris": 0.4888304862023653,
+   "cakupan_empiris_3thn_terakhir": 0.5751633986928104,
+   "di_bawah_rentang": 0.2325886990801577,
+   "di_atas_rentang": 0.278580814717477,
+   "lebar_empiris_persen": 2.015236556756668
+  },
+  {
+   "horizon_hari": 21,
+   "tingkat": 0.8,
+   "cakupan_ewma": 0.8015768725361366,
+   "cakupan_empiris": 0.8160315374507228,
+   "cakupan_empiris_3thn_terakhir": 0.8496732026143791,
+   "di_bawah_rentang": 0.08804204993429698,
+   "di_atas_rentang": 0.09592641261498029,
+   "lebar_empiris_persen": 4.909607452974393
+  },
+  {
+   "horizon_hari": 21,
+   "tingkat": 0.95,
+   "cakupan_ewma": 0.9145860709592641,
+   "cakupan_empiris": 0.9605781865965834,
+   "cakupan_empiris_3thn_terakhir": 0.9738562091503268,
+   "di_bawah_rentang": 0.022339027595269383,
+   "di_atas_rentang": 0.017082785808147174,
+   "lebar_empiris_persen": 9.680209961848234
+  },
+  {
+   "horizon_hari": 63,
+   "tingkat": 0.5,
+   "cakupan_ewma": 0.5232403718459495,
+   "cakupan_empiris": 0.448871181938911,
+   "cakupan_empiris_3thn_terakhir": 0.477124183006536,
+   "di_bawah_rentang": 0.24833997343957503,
+   "di_atas_rentang": 0.30278884462151395,
+   "lebar_empiris_persen": 3.793970918459402
+  },
+  {
+   "horizon_hari": 63,
+   "tingkat": 0.8,
+   "cakupan_ewma": 0.8074369189907038,
+   "cakupan_empiris": 0.7848605577689243,
+   "cakupan_empiris_3thn_terakhir": 0.8235294117647058,
+   "di_bawah_rentang": 0.10225763612217796,
+   "di_atas_rentang": 0.11288180610889774,
+   "lebar_empiris_persen": 8.498852567055346
+  },
+  {
+   "horizon_hari": 63,
+   "tingkat": 0.95,
+   "cakupan_ewma": 0.9123505976095617,
+   "cakupan_empiris": 0.953519256308101,
+   "cakupan_empiris_3thn_terakhir": 0.9411764705882353,
+   "di_bawah_rentang": 0.02257636122177955,
+   "di_atas_rentang": 0.02390438247011952,
+   "lebar_empiris_persen": 17.38484987557872
+  }
+ ],
+ "robustness_paruh": [
+  {
+   "horizon_hari": 21,
+   "periode": "2012-2019",
+   "model": "Tren lima tahun (drift)",
+   "rmse_vs_rw": 1.0012273211879719
+  },
+  {
+   "horizon_hari": 21,
+   "periode": "2012-2019",
+   "model": "Momentum 3 bulan",
+   "rmse_vs_rw": 0.9964703223331718
+  },
+  {
+   "horizon_hari": 21,
+   "periode": "2012-2019",
+   "model": "Penggerak global",
+   "rmse_vs_rw": 1.0351954630380813
+  },
+  {
+   "horizon_hari": 21,
+   "periode": "2012-2019",
+   "model": "Gabungan",
+   "rmse_vs_rw": 1.1225120121668715
+  },
+  {
+   "horizon_hari": 21,
+   "periode": "2020-2026",
+   "model": "Tren lima tahun (drift)",
+   "rmse_vs_rw": 0.9989761895098471
+  },
+  {
+   "horizon_hari": 21,
+   "periode": "2020-2026",
+   "model": "Momentum 3 bulan",
+   "rmse_vs_rw": 0.9853801159104929
+  },
+  {
+   "horizon_hari": 21,
+   "periode": "2020-2026",
+   "model": "Penggerak global",
+   "rmse_vs_rw": 1.061015125549207
+  },
+  {
+   "horizon_hari": 21,
+   "periode": "2020-2026",
+   "model": "Gabungan",
+   "rmse_vs_rw": 1.0446987266668593
+  },
+  {
+   "horizon_hari": 63,
+   "periode": "2012-2019",
+   "model": "Tren lima tahun (drift)",
+   "rmse_vs_rw": 0.9997799243233161
+  },
+  {
+   "horizon_hari": 63,
+   "periode": "2012-2019",
+   "model": "Momentum 3 bulan",
+   "rmse_vs_rw": 0.9793494313243927
+  },
+  {
+   "horizon_hari": 63,
+   "periode": "2012-2019",
+   "model": "Penggerak global",
+   "rmse_vs_rw": 1.0248679085231491
+  },
+  {
+   "horizon_hari": 63,
+   "periode": "2012-2019",
+   "model": "Gabungan",
+   "rmse_vs_rw": 1.105399832440008
+  },
+  {
+   "horizon_hari": 63,
+   "periode": "2020-2026",
+   "model": "Tren lima tahun (drift)",
+   "rmse_vs_rw": 0.9874510172973037
+  },
+  {
+   "horizon_hari": 63,
+   "periode": "2020-2026",
+   "model": "Momentum 3 bulan",
+   "rmse_vs_rw": 1.0006352976377348
+  },
+  {
+   "horizon_hari": 63,
+   "periode": "2020-2026",
+   "model": "Penggerak global",
+   "rmse_vs_rw": 1.0552560561833617
+  },
+  {
+   "horizon_hari": 63,
+   "periode": "2020-2026",
+   "model": "Gabungan",
+   "rmse_vs_rw": 1.0417712004576871
+  }
+ ],
+ "prakiraan": {
+  "21": {
+   "tanggal_sasaran_perkiraan": "2027-01-11",
+   "kuantil": {
+    "0.025": 17763.881445270938,
+    "0.1": 18077.942993182183,
+    "0.25": 18323.30110975567,
+    "0.5": 18490.46996529937,
+    "0.75": 18650.390557758357,
+    "0.9": 18815.93398438723,
+    "0.975": 19011.003357017766
+   }
+  },
+  "63": {
+   "tanggal_sasaran_perkiraan": "2027-03-10",
+   "kuantil": {
+    "0.025": 17542.628594005382,
+    "0.1": 17873.800055843425,
+    "0.25": 18325.72847046592,
+    "0.5": 18670.208146872334,
+    "0.75": 18960.191040654423,
+    "0.9": 19248.76638221939,
+    "0.975": 19484.775924160353
+   }
+  }
+ },
+ "jisdor_silang": null,
+ "rentang_uji": {
+  "21": [
+   "2012-01-02",
+   "2026-11-09"
+  ],
+  "63": [
+   "2012-01-02",
+   "2026-09-14"
+  ]
+ }
+}

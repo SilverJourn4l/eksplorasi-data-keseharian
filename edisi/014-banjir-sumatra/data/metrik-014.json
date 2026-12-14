@@ -1,0 +1,112 @@
+{
+ "edisi": 14,
+ "panen_hujan": "2026-12-08",
+ "diunduh": "2026-12-14",
+ "sumber": [
+  "BNPB Portal Satu Data Bencana Indonesia (data.bnpb.go.id), kompilasi 2010-2025",
+  "Open-Meteo Historical Weather API (reanalisis ERA5), tiga titik grid"
+ ],
+ "banjir_2025_nasional": {
+  "kejadian": 2009,
+  "meninggal": 1353,
+  "hilang": 182,
+  "mengungsi": 1115244
+ },
+ "tiga_provinsi": {
+  "meninggal": 1206,
+  "pangsa_meninggal": 0.8913525498891353,
+  "pangsa_mengungsi": 0.872774029719057,
+  "pangsa_kejadian": 0.09059233449477352,
+  "rinci": [
+   {
+    "Provinsi": "ACEH",
+    "meninggal": 564,
+    "mengungsi": 947224,
+    "kejadian": 48
+   },
+   {
+    "Provinsi": "SUMATERA UTARA",
+    "meninggal": 375,
+    "mengungsi": 15217,
+    "kejadian": 97
+   },
+   {
+    "Provinsi": "SUMATERA BARAT",
+    "meninggal": 267,
+    "mengungsi": 10915,
+    "kejadian": 37
+   }
+  ]
+ },
+ "kejadian_banjir_per_tahun": {
+  "2010": 1060,
+  "2011": 573,
+  "2012": 584,
+  "2013": 725,
+  "2014": 596,
+  "2015": 525,
+  "2016": 824,
+  "2017": 979,
+  "2018": 871,
+  "2019": 784,
+  "2020": 1518,
+  "2021": 1794,
+  "2022": 1531,
+  "2023": 1255,
+  "2024": 1420,
+  "2025": 2009
+ },
+ "hujan_titik": [
+  {
+   "titik": "Aceh (Aceh Tamiang)",
+   "median_1991_2024": 84.55,
+   "maks_sebelum_2025": 280.20000000000005,
+   "tahun_maks_sebelum": 2008,
+   "maks3_2025": 991.9000000000001,
+   "tgl_terbasah_2025": "2025-11-26",
+   "harian_2025": 587.1,
+   "rasio_2025_median": 11.731519810762864,
+   "rasio_2025_maks_sebelumnya": 3.5399714489650247,
+   "peringkat_2025_dari_35": 1,
+   "maks3_2026": 97.10000000000001,
+   "peringkat_2026_dari_36": 14,
+   "total_2025": 1491.8000000000002,
+   "total_2026": 654.6999999999999,
+   "median_total": 468.45
+  },
+  {
+   "titik": "Sumut (Tapanuli Tengah)",
+   "median_1991_2024": 132.9,
+   "maks_sebelum_2025": 312.79999999999995,
+   "tahun_maks_sebelum": 1991,
+   "maks3_2025": 331.2,
+   "tgl_terbasah_2025": "2025-11-26",
+   "harian_2025": 141.7,
+   "rasio_2025_median": 2.492099322799097,
+   "rasio_2025_maks_sebelumnya": 1.0588235294117647,
+   "peringkat_2025_dari_35": 1,
+   "maks3_2026": 156.8,
+   "peringkat_2026_dari_36": 14,
+   "total_2025": 990.4000000000002,
+   "total_2026": 934.8999999999999,
+   "median_total": 626.8000000000001
+  },
+  {
+   "titik": "Sumbar (Padang Pariaman)",
+   "median_1991_2024": 126.80000000000001,
+   "maks_sebelum_2025": 319.0,
+   "tahun_maks_sebelum": 2011,
+   "maks3_2025": 241.39999999999998,
+   "tgl_terbasah_2025": "2025-11-27",
+   "harian_2025": 103.7,
+   "rasio_2025_median": 1.9037854889589902,
+   "rasio_2025_maks_sebelumnya": 0.7567398119122256,
+   "peringkat_2025_dari_35": 3,
+   "maks3_2026": 206.8,
+   "peringkat_2026_dari_36": 7,
+   "total_2025": 1087.5,
+   "total_2026": 902.3,
+   "median_total": 648.4999999999999
+  }
+ ]
+}
