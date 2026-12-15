@@ -26,6 +26,8 @@ Jurnal ini membedah fenomena keseharian lewat data publik Indonesia. Arsip tiap 
 | 015 | Lingkungan | Karhutla 2026: seburuk 2015? |
 | 016 | Keuangan | Rupiah awal 2027: di kisaran berapa, dan seberapa bisa dipercaya perkiraannya? |
 | 017 | Ekonomi | Anak muda menganggur: seberapa besar, dan apakah ini masalah baru? |
+| 018 | Keuangan | Harga beras naik, panen menyusut: apakah keduanya berhubungan? |
+| 019 | Keuangan | Uang negara 2026: dari mana datang, ke mana pergi, dan apakah cukup sampai Desember? |
 
 ## Kejujuran sumber
 
