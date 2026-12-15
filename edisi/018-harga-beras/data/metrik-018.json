@@ -1,0 +1,43 @@
+{
+ "edisi": 18,
+ "diunduh": "2026-12-14",
+ "sumber": [
+  "BPS, BRS No. 122/12/Th. XXIX, 1 Des 2026 (Luas Panen dan Produksi Padi, KSA Oktober 2026)",
+  "BPS, BRS No. 117/12/Th. XXIX, 1 Des 2026 (Nilai Tukar Petani November 2026; harga beras di penggilingan)",
+  "BPS, BRS No. 115/12/Th. XXIX, 1 Des 2026 (Inflasi November 2026)"
+ ],
+ "harga_nov_2026_rp_kg": {
+  "premium": 15313,
+  "medium": 14166,
+  "total": 14471
+ },
+ "harga_nov_2025_rp_kg": {
+  "premium": 13550,
+  "medium": 13195,
+  "total": 13320
+ },
+ "harga_naik_setahun_pct": {
+  "premium": 13.01,
+  "medium": 7.36,
+  "total": 8.64
+ },
+ "selisih_premium_medium_rp": [
+  355,
+  1147
+ ],
+ "andil_beras_inflasi_tahunan_nov_2026_poin": 0.2,
+ "luas_panen_okt_2026_juta_ha": 0.65,
+ "luas_panen_okt_2025_juta_ha": 0.86,
+ "produksi_beras_juta_ton": {
+  "2024": 30.62,
+  "2025": 34.69,
+  "2026": 33.04
+ },
+ "perubahan_produksi_beras_per_musim_pct": {
+  "Jan-Apr": 0.12,
+  "Mei-Agu": 0.02,
+  "Sep-Des": -17.76
+ },
+ "potensi_beras_nov_jan_juta_ton": 3.72,
+ "potensi_beras_nov_jan_pct": -25.29
+}

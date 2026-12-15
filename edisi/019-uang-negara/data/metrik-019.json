@@ -1,0 +1,88 @@
+{
+ "edisi": 19,
+ "diunduh": "2026-12-15",
+ "sumber": [
+  "Kemenkeu, Konferensi Pers APBN KiTa edisi November 2026 (realisasi APBN s.d. 31 Oktober 2026), 13 November 2026",
+  "Pemprov DKI Jakarta, Keputusan Gubernur No. 1142 Tahun 2025 tentang UMP 2026 (skala hitung)"
+ ],
+ "realisasi_okt_2026_triliun": {
+  "pendapatan": 2618.0,
+  "pajak": 1796.8,
+  "bea_cukai": 267.2,
+  "pnbp": 551.8,
+  "belanja": 2997.2,
+  "kl": 1239.1,
+  "non_kl": 1104.5,
+  "tkd": 653.6,
+  "defisit": -379.3,
+  "pembiayaan": 595.2
+ },
+ "realisasi_okt_2025_triliun": {
+  "pendapatan": 2113.5,
+  "pajak": 1459.0,
+  "bea_cukai": 249.3,
+  "pnbp": 402.7,
+  "belanja": 2593.0,
+  "kl": 961.2,
+  "non_kl": 918.4,
+  "tkd": 713.4,
+  "defisit": -479.5,
+  "pembiayaan": 533.7
+ },
+ "pendapatan_per_ump_rupiah": {
+  "Pajak": {
+   "2025": 3955000,
+   "2026": 3933000
+  },
+  "Bea dan cukai": {
+   "2025": 676000,
+   "2026": 585000
+  },
+  "PNBP": {
+   "2025": 1092000,
+   "2026": 1208000
+  }
+ },
+ "ump_jakarta_2026": 5729876,
+ "belanja_per_ump_2026_rupiah": {
+  "Lainnya di luar kementerian (a.l. bunga utang, pensiun)": 1317000,
+  "Transfer ke daerah": 1250000,
+  "Subsidi dan kompensasi energi": 795000,
+  "Belanja barang, di luar MBG": 718000,
+  "Belanja pegawai": 613000,
+  "Belanja modal": 475000,
+  "Makan Bergizi Gratis (MBG)": 324000,
+  "Bantuan sosial": 239000
+ },
+ "subsidi_kompensasi_triliun": {
+  "2025": 314.9,
+  "2026": 415.8,
+  "tumbuh_pct": 32.0
+ },
+ "mbg_triliun": {
+  "lewat_belanja_barang": 169.6,
+  "total": 173.2
+ },
+ "bbm_okt_2026": [
+  {
+   "bbm": "Pertalite",
+   "jual": 10000,
+   "keekonomian": 18102,
+   "jual_pct_keekonomian": 55.2,
+   "selisih": 8102
+  },
+  {
+   "bbm": "Solar",
+   "jual": 6800,
+   "keekonomian": 21457,
+   "jual_pct_keekonomian": 31.7,
+   "selisih": 14657
+  }
+ ],
+ "proyeksi_setahun_triliun": {
+  "pendapatan": 3208.1,
+  "belanja": 3942.4,
+  "defisit": 734.3,
+  "defisit_pct_pdb": 2.85
+ }
+}
