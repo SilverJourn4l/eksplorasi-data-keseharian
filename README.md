@@ -28,6 +28,7 @@ Jurnal ini membedah fenomena keseharian lewat data publik Indonesia. Arsip tiap 
 | 017 | Ekonomi | Anak muda menganggur: seberapa besar, dan apakah ini masalah baru? |
 | 018 | Keuangan | Harga beras naik, panen menyusut: apakah keduanya berhubungan? |
 | 019 | Keuangan | Uang negara 2026: dari mana datang, ke mana pergi, dan apakah cukup sampai Desember? |
+| 020 | Ekonomi | Upah buruh 2026: berapa yang benar-benar diterima, dan siapa yang di bawah UMP? |
 
 ## Kejujuran sumber
 

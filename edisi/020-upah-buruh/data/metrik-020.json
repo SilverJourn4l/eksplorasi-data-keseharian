@@ -1,0 +1,24 @@
+{
+  "tanggal_unduh": "2026-12-15",
+  "rata_upah_juta": 3.42,
+  "upah_laki_juta": 3.67,
+  "upah_perempuan_juta": 2.97,
+  "rasio_perempuan_laki": 0.809,
+  "ump_dki": 5729876,
+  "ump_jabar": 2317601,
+  "ump_median": 3490868.5,
+  "provinsi_ump_di_atas_rata": 20,
+  "rasio_ump_tertinggi_terendah": 2.47,
+  "lapangan_usaha_di_bawah_ump_terendah": [
+    "Pertanian",
+    "Jasa lainnya"
+  ],
+  "lapangan_usaha_perempuan_di_bawah_ump_terendah": [
+    "Air dan pengelolaan limbah",
+    "Akomodasi dan makan minum",
+    "Pertanian",
+    "Jasa lainnya"
+  ],
+  "lapangan_usaha_di_atas_rata": 11,
+  "rasio_pendidikan_tertinggi_terendah": 2.35
+}
