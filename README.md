@@ -29,6 +29,11 @@ Jurnal ini membedah fenomena keseharian lewat data publik Indonesia. Arsip tiap 
 | 018 | Keuangan | Harga beras naik, panen menyusut: apakah keduanya berhubungan? |
 | 019 | Keuangan | Uang negara 2026: dari mana datang, ke mana pergi, dan apakah cukup sampai Desember? |
 | 020 | Ekonomi | Upah buruh 2026: berapa yang benar-benar diterima, dan siapa yang di bawah UMP? |
+| 021 | Ekonomi | Garis kemiskinan 2026: Rp669.235 per orang, apa artinya, dan cukupkah satu UMP untuk satu keluarga? |
+| 022 | Energi | Minyak dunia melonjak di 2026: kenapa harga Pertalite tetap Rp10.000, dan siapa yang membayar selisihnya? |
+| 023 | Keuangan | Rupiah di Rp18.400 per dolar, terlemah dalam seri sejak 1999: apakah karena The Fed menaikkan bunga? |
+| 024 | Pangan | Harga pangan dunia naik 5,4% setahun, tetapi inflasi Sulawesi Utara 7,47% dan Jakarta 2,26%: kenapa beda jauh? |
+| 025 | Ketenagakerjaan | 80.801 pekerja melaporkan PHK sepanjang Januari–November 2026: seberapa besar, di mana, dan kenapa angka terbaru tidak boleh dibaca mentah? |
 
 ## Kejujuran sumber
 
