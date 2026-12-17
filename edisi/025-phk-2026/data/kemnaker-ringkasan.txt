@@ -1,0 +1,3 @@
+total_jan_nov_2026=80801
+total_jan_okt_2026_publikasi_sebelumnya=72336
+sisa_provinsi_tak_tercantum=2

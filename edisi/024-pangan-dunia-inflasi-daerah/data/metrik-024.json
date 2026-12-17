@@ -1,0 +1,18 @@
+{
+  "tanggal_unduh": "2026-12-16",
+  "ffpi_nov_2026": 132.0,
+  "ffpi_okt_2026": 133.7,
+  "ffpi_nov_2025": 125.2,
+  "ffpi_puncak": 160.2,
+  "ffpi_puncak_bulan": "2022-03",
+  "minyak_nabati_nov_2026": 198.3,
+  "inflasi_nasional_nov_2026": 3.01,
+  "inflasi_prov_min": 2.26,
+  "inflasi_prov_maks": 7.47,
+  "inflasi_prov_median": 3.59,
+  "median_jawa": 2.66,
+  "median_sumatera": 3.56,
+  "median_luar": 4.32,
+  "provinsi_di_atas_4_persen": 16,
+  "spearman_inflasi_vs_miskin": 0.31
+}

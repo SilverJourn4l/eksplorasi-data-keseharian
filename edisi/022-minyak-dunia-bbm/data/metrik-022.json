@@ -1,0 +1,21 @@
+{
+  "tanggal_unduh": "2026-12-16",
+  "brent_data_terakhir": "2026-12-08",
+  "brent_des_2025": 62.54,
+  "brent_okt_2026": 123.93,
+  "brent_puncak_bulan": "2026-10",
+  "brent_puncak": 123.93,
+  "mentah_rp_liter_des_2025": 6568,
+  "mentah_rp_liter_okt_2026": 14031,
+  "pertalite_jual": 10000,
+  "pertalite_keekonomian": 18102,
+  "solar_jual": 6800,
+  "solar_keekonomian": 21457,
+  "subsidi_kompensasi_2025": 314.9,
+  "subsidi_kompensasi_2026": 415.8,
+  "tambahan": 100.9,
+  "inflasi_min": 2.42,
+  "inflasi_maks": 4.76,
+  "inflasi_nov_2026": 3.01,
+  "korelasi_inflasi_brent": -0.56
+}

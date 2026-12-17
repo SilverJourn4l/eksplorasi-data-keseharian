@@ -1,0 +1,24 @@
+{
+  "tanggal_unduh": "2026-12-16",
+  "tanggal_kurs_terakhir": "2026-12-15",
+  "kurs_terakhir": 18416,
+  "kurs_rekor_seri": 18417,
+  "tanggal_rekor": "2026-12-14",
+  "kurs_29_des_2025": 16771,
+  "pelemahan_total_persen": 9.81,
+  "kurs_sebelum_kenaikan_pertama": 17670,
+  "pelemahan_sebelum_kenaikan_pertama_persen": 5.36,
+  "pangsa_pelemahan_sebelum_kenaikan": 0.55,
+  "fed_naik": [
+    "2026-09-17",
+    "2026-12-10"
+  ],
+  "bunga_fed_awal": 3.64,
+  "bunga_fed_akhir": 4.14,
+  "dolar_luas_perubahan_persen": 4.66,
+  "peringkat_rupiah_dari_14": 3,
+  "mingguan_n": 153,
+  "korelasi_mingguan_idr_dolar": 0.53,
+  "r2_dolar_saja": 0.28,
+  "r2_regresi_ganda": 0.28
+}

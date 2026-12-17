@@ -1,0 +1,18 @@
+{
+  "tanggal_unduh": "2026-12-16",
+  "persen_miskin": 8.07,
+  "juta_miskin": 22.93,
+  "garis_kemiskinan_kapita": 669235,
+  "garis_kemiskinan_rumah_tangga": 3091866,
+  "anggota_rt_miskin": 4.62,
+  "persen_miskin_maret_2015": 11.22,
+  "puncak_pandemi_persen": 10.19,
+  "provinsi_ump_di_bawah_gk_rt": 23,
+  "ump_per_gk_kapita_min": 3.54,
+  "ump_per_gk_kapita_maks": 7.33,
+  "rokok_kretek_pct_gk_kota": 10.83,
+  "rokok_kretek_pct_gk_desa": 10.18,
+  "beras_pct_gk_kota": 20.52,
+  "beras_pct_gk_desa": 24.6,
+  "korelasi_rasio_vs_persen_miskin": -0.08
+}

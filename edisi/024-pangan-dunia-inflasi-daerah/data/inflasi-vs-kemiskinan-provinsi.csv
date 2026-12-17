@@ -1,0 +1,39 @@
+provinsi,ihk,inflasi_yoy,inflasi_mtm,wilayah,persen_miskin
+Aceh,116.54,5.54,-0.2,Sumatera,12.34
+Sumatera Utara,114.4,3.6,-0.03,Sumatera,7.1
+Sumatera Barat,115.55,4.32,0.09,Sumatera,5.27
+Riau,114.6,3.37,0.06,Sumatera,6.19
+Jambi,113.46,3.31,-0.14,Sumatera,6.67
+Sumatera Selatan,112.9,3.03,0.18,Sumatera,9.5
+Bengkulu,112.34,3.61,-0.07,Sumatera,11.83
+Lampung,113.08,3.6,0.13,Sumatera,9.31
+Kepulauan Bangka Belitung,109.5,2.77,-0.22,Sumatera,4.75
+Kepulauan Riau,113.7,3.52,0.24,Sumatera,4.09
+DKI Jakarta,110.55,2.26,0.01,Jawa,3.96
+Jawa Barat,112.59,2.65,-0.09,Jawa,6.54
+Jawa Tengah,112.36,2.68,-0.12,Jawa,9.21
+DI Yogyakarta,112.17,2.7,-0.04,Jawa,9.7
+Jawa Timur,112.48,2.8,-0.12,Jawa,9.06
+Banten,111.45,2.44,-0.05,Jawa,5.38
+Bali,114.0,3.41,-0.04,Luar Jawa dan Sumatera,3.44
+Nusa Tenggara Barat,112.51,2.78,-0.11,Luar Jawa dan Sumatera,11.17
+Nusa Tenggara Timur,110.72,2.46,0.18,Luar Jawa dan Sumatera,17.52
+Kalimantan Barat,112.3,3.5,-0.4,Luar Jawa dan Sumatera,5.78
+Kalimantan Tengah,114.35,5.05,0.06,Luar Jawa dan Sumatera,5.09
+Kalimantan Selatan,115.06,4.39,0.02,Luar Jawa dan Sumatera,3.63
+Kalimantan Timur,112.93,3.58,-0.04,Luar Jawa dan Sumatera,5.14
+Kalimantan Utara,110.57,2.51,-0.05,Luar Jawa dan Sumatera,5.18
+Sulawesi Utara,116.12,7.47,-0.96,Luar Jawa dan Sumatera,6.32
+Sulawesi Tengah,115.14,4.14,0.03,Luar Jawa dan Sumatera,10.46
+Sulawesi Selatan,113.29,4.17,-0.13,Luar Jawa dan Sumatera,7.24
+Sulawesi Tenggara,114.76,4.93,0.17,Luar Jawa dan Sumatera,10.02
+Gorontalo,113.66,4.91,0.25,Luar Jawa dan Sumatera,12.16
+Sulawesi Barat,112.15,3.08,-0.36,Luar Jawa dan Sumatera,10.0
+Maluku,114.6,4.25,0.32,Luar Jawa dan Sumatera,14.91
+Maluku Utara,115.63,5.1,0.1,Luar Jawa dan Sumatera,5.79
+Papua Barat,114.6,5.14,-0.53,Luar Jawa dan Sumatera,18.68
+Papua Barat Daya,111.9,4.65,-0.52,Luar Jawa dan Sumatera,16.49
+Papua,109.36,2.72,0.51,Luar Jawa dan Sumatera,18.39
+Papua Selatan,117.32,6.47,1.64,Luar Jawa dan Sumatera,18.54
+Papua Tengah,118.34,4.56,-0.69,Luar Jawa dan Sumatera,30.41
+Papua Pegunungan,121.71,7.13,0.47,Luar Jawa dan Sumatera,26.34
